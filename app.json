@@ -8,20 +8,18 @@
     "scheme": "quizsphere",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
-
     "ios": {
       "supportsTablet": true
     },
-
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/branding/icon.png",
         "backgroundColor": "#BC74F7"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.apurva624.quizsphere"
     },
-
     "plugins": [
       "expo-router",
       [
@@ -37,10 +35,15 @@
       ],
       "expo-font"
     ],
-
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "6f2cfd76-ad9c-427c-ae66-2b599cc03315"
+      }
     }
   }
 }

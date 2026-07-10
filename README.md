@@ -29,7 +29,18 @@ QuizSphere is a modern cross-platform quiz application built using **React Nativ
 
 ## 📱 Screenshots
 
-*(Screenshots will be added here.)*
+### 🏠 Home Screen
+![Home Screen](assets/screenshots/home.png)
+
+### 📚 Categories
+![Categories](assets/screenshots/categories.png)
+
+### ❓ Quiz Screen
+![Quiz Screen](assets/screenshots/quiz.png)
+
+### 🏆 Result Screen
+![Result Screen](assets/screenshots/result1.png)
+![Result Screen](assets/screenshots/result2.png)
 
 ---
 
